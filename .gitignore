@@ -1,0 +1,8 @@
+# Terraform state & related files
+*.tfstate
+*.tfstate.*
+crash.log
+override.tf
+override.tf.json
+.terraform/
+.terraform.lock.hcl
